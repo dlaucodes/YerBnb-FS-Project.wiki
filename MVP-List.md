@@ -1,4 +1,3 @@
-# MVP List
 
 YerBnb is a clone of AirBnb.  Like AirBnb, it allows users to browse listings available for short term stays.
 
