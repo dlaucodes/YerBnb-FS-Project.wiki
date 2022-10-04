@@ -5,5 +5,5 @@ Welcome to the YerBnb wiki!
 - [MVP list](mvp-list)
 - [Schema](schema)
 - [State Shape](StateShape)
-- [Front end](Frontend Routes)
-- [Back end](Backend Routes)
+- [Frontend](Frontend Routes)
+- [Backend](Backend Routes)
