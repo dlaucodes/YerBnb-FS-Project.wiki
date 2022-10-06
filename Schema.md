@@ -41,7 +41,6 @@
 | `listing_id` |  integer  | not null              |
 | `user_id`    |  integer  | not null              |
 | `review`     |  text     | not null              |
-| `user_id`    |  integer  | not null              |
 | `rating`     |  integer  | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
