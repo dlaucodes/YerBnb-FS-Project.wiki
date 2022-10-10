@@ -11,7 +11,7 @@
       - ```ProfileComponenet```
 -```/listings````
    -```Listings```
--```/listings/id````
+-```/listings/id```
   -```IndividualListing```
 -```reviews/id```
  -```Review```
