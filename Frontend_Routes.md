@@ -1,4 +1,4 @@
-````
+
 - ```/```
    - ```Landing Page```
 - ```/login```
@@ -9,16 +9,16 @@
    - ```UserProfile```
    - ```ProfileComponent```
       - ```ProfileComponenet```
--```/listings````
-   -```Listings```
--```/listings/id```
-  -```IndividualListing```
--```reviews/id```
- -```Review```
--```review_id/edit```
-  -```ReviewEdit```
--```reservations/id```
-  -```UserReservation```
+- ```/listings```
+   - ```Listings```
+- ```/listings/id```
+  - ```IndividualListing```
+- ```reviews/id```
+ - ```Review```
+- ```review_id/edit```
+  - ```ReviewEdit```
+- ```reservations/id```
+  - ```UserReservation```
 
 
 
