@@ -8,13 +8,13 @@
 - ```/users/:userId```
    - ```UserProfile```
    - ```ProfileComponent```
-      - ```ProfileComponenet```
+      - ```ProfileComponent```
 - ```/listings```
    - ```Listings```
 - ```/listings/id```
   - ```IndividualListing```
 - ```reviews/id```
- - ```Review```
+  - ```Review```
 - ```review_id/edit```
   - ```ReviewEdit```
 - ```reservations/id```
