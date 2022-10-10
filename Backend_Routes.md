@@ -2,29 +2,29 @@
 * GET / StaticPagesController#root
 
 ## Users
-* GET /api/users
-* GET /api/users/:user_id
-* POST /api/users
+* GET /api/users -returns user's information for displayed listing
+* GET /api/users/:user_id -delete a user
+* POST /api/users -sign up
 
 ## Listings
-* GET /api/listings
-* GET /api/listings/:id
+* GET /api/listings -returns listings
+* GET /api/listings/:id -returns a listing
 
 
 ## Session
-* POST /api/session
-* DELETE /api/session
+* POST /api/session -login
+* DELETE /api/session -logout
 
 ## Reviews
-* GET /api/reviews
-* GET /api/reviews/:id
-* POST /api/reviews
-* PATCH /api/reviews/:id
-* DELETE /api/reviews/:id
+* GET /api/reviews -returns reviews for a listing
+* GET /api/reviews/:id -returns a review of a listing
+* POST /api/reviews -creates a review
+* PUT /api/reviews/:id -edit a review
+* DELETE /api/reviews/:id -delete a review
 
 ## Reservations
-* GET /api/reservations
-* GET /api/reservations/:id
-* DELETE /api/reservations/:id
+* GET /api/reservations -returns reservations of a user
+* GET /api/reservations/:id -returns a reservation
+* DELETE /api/reservations/:id -deletes a reservation
 
 
