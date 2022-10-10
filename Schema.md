@@ -29,7 +29,7 @@
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
-- `index on `owner_id`
+- index on `owner_id`
 - `belongs_to user`
 
 ## `Reviews`
@@ -44,8 +44,8 @@
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
-- `index on user_id`
-- `index on listing_id`
+- index on `user_id`
+- index on `listing_id`
 - `belongs_to user`
 
 
@@ -60,8 +60,8 @@
 | `updated_at` | datetime  | not null              |
 
 
-- `index on `guest_id`
-- `index on `listing_id`
+- index on `guest_id`
+- index on `listing_id`
 - `belongs_to user`
 
 
